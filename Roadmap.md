@@ -31,8 +31,8 @@ Continued progress on Development and Shopping experiences as part of Magento 2.
 * Magento 2.3+ integration
 * Improved deployment with middle-tier (template)
 * REST extension coverage (hybrid) for GraphQL
-Multi-store deployment (multi-casting)
-###Shopping Experience
+* Multi-store deployment (multi-casting)
+### Shopping Experience
 * Checkout (ongoing)
 * Shipping address and methods (fixed)
 * Payment methods (check and money order)

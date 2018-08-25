@@ -1,5 +1,5 @@
 # Phase 1 - Complete
-Early adoption of PWA Studio and Venia reference storefront (theme) for merchants, partners and developers to start using PWA with Magento.
+_Early adoption of PWA Studio and Venia reference storefront (theme) for merchants, partners and developers to start using PWA with Magento._
 ### Development Experience
 * Developer tools, framework, whitepaper and examples to give developers what they need to create POC of PWA with * Magento and contribute to Community Engineering.
 * Standards-based “headless” approach with Magento
@@ -15,7 +15,7 @@ Early adoption of PWA Studio and Venia reference storefront (theme) for merchant
 * Checkout
 * Confirmation
 # Phase 2 - In Progress
-Continued progress on Development and Shopping experiences as part of Magento 2.3 release in late 2018. Completion of architecture and extensibility along with key improvements to configuration, setup and workflow for developer enablement.
+_Continued progress on Development and Shopping experiences as part of Magento 2.3 release in late 2018. Completion of architecture and extensibility along with key improvements to configuration, setup and workflow for developer enablement._
 ### Development Experience
 * Architecture (continued)
 * Extensibility updates for Magento 2

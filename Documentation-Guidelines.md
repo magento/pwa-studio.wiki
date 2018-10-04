@@ -64,7 +64,7 @@ Example: [REST API client][]
 
 ## Venia implementation documentation
 
-Since Venia is a proof-of-concept storefront, we must document how it was put together so that others can learn how to create their own storefront.
+Since Venia is a reference storefront, we must document how it was put together so that others can learn how to create their own storefront.
 
 Venia implementation documentation should include the following:
 

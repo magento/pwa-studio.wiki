@@ -19,28 +19,21 @@ _Continued progress on Development and Shopping experiences as part of Magento 2
 ### Development Experience
 * Architecture (continued)
 * Extensibility updates for Magento 2
-* Middle-tier architecture for SEO and interoperability
+* Middle-tier architecture and template for SEO and interoperability (UPWARD)
 * Data and content access layer (e.g. GraphQL and REST)
 * Configuration and setup
-* Portable environment and configuration (e.g. Docker)
 * Improved documentation and examples
 * Updates for “smart” defaults
-* Workflow
+* Workflow improvements
 * Real-time updates for IDE (Webpack)
 * Additional rules for optimization and best practices (performance)
 * Magento 2.3+ integration
-* Improved deployment with middle-tier (template)
-* REST extension coverage (hybrid) for GraphQL
 * Multi-store deployment (multi-casting)
 ### Shopping Experience
-* Checkout (ongoing)
-* Shipping address and methods (fixed)
-* Payment methods (check and money order)
-* CMS
-* Homepage
-* Navigation
-* Other static pages (as needed)
-* Basic authentication
-* Login
-* Account management
-* Order history (limited)
+* Homepage, Category, Product Details and Checkout (basic)
+* Shipping address and methods (static)
+* Payment methods (check, money order and credit/debit**)
+* Basic content (CMS)
+* Basic navigation
+* Account management (create and manage)
+* Purchase History (including order details)

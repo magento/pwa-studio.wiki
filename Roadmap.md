@@ -37,7 +37,7 @@ _Continued progress on Development and Shopping experiences as part of Magento 2
 * Basic navigation
 * Account management (create and manage)
 * Purchase History (including order details)
-* Basic offline and device support (web app manifest and service worker)
+* Basic offline and device support (web app manifest, service worker)
 # Phase 3 - Planned
 _Current plan for Development and Shopping experiences after Magento 2.3 including completion of Venia PWA storefront with focus on extension support and developer enablement after our first release._
 ### Development Experience

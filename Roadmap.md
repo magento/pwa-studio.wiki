@@ -14,13 +14,13 @@ _Early adoption of PWA Studio and Venia reference storefront (theme) for merchan
 * Cart
 * Checkout
 * Confirmation
-# Phase 2 - In Progress
+# Phase 2 - In Progress (MVP)
 _Continued progress on Development and Shopping experiences as part of Magento 2.3 release in late 2018. Completion of architecture and extensibility along with key improvements to configuration, setup and workflow for developer enablement._
 ### Development Experience
 * Architecture (continued)
 * Extensibility updates for Magento 2
 * Middle-tier architecture and template for SEO and interoperability (UPWARD)
-* Data and content access layer (e.g. GraphQL and REST)
+* Data and content access layer with GraphQL and REST (fallback)
 * Configuration and setup
 * Improved documentation and examples
 * Updates for “smart” defaults
@@ -37,3 +37,19 @@ _Continued progress on Development and Shopping experiences as part of Magento 2
 * Basic navigation
 * Account management (create and manage)
 * Purchase History (including order details)
+* Basic offline and device support (web app manifest and service worker)
+# Phase 3 - Planned
+_Current plan for Development and Shopping experiences after Magento 2.3 including completion of Venia PWA storefront with focus on extension support and developer enablement after our first release._
+### Development Experience
+* Improved data and content access layer with GraphQL and REST (fallback)
+* Performance improvements (optimization)
+* Additional refactoring and modularity
+### Shopping Experience
+* Advanced search
+* Wish list
+* Gift registry
+* Coupon codes
+* Subscriptions
+* Additional product types (bundled, virtual)
+* Additional payment methods (gift card)
+* Store credit and loyalty (points)

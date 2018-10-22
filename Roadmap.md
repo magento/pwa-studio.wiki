@@ -46,6 +46,7 @@ _Current plan for Development and Shopping experiences after Magento 2.3 includi
 * Additional refactoring and modularity
 ### Shopping Experience
 * Advanced search
+* Sorting and filtering for Category
 * Wish list
 * Gift registry
 * Coupon codes

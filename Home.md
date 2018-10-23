@@ -7,7 +7,7 @@ If you are looking for developer documentation for the individual PWA Studio too
 
 ## Project directories
 
-The `pwa-studio` repository is a monorepo that contains the following PWA Studio projects under the `packages` directory:
+The `pwa-studio` repository is a monorepo that contains the following PWA Studio projects:
 
 *   `peregrine` - An eCommerce component library
 *   `pwa-buildpack` - Tool and library for building and developing a Magento PWA theme

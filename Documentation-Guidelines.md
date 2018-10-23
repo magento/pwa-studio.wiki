@@ -76,7 +76,7 @@ Venia implementation documentation should include the following:
 Example: [REST checkout flow][]
 
 [Markdown]: https://daringfireball.net/projects/markdown/syntax
-[Storybook]: https://github.com/magento-research/pwa-studio/blob/jimothy/GH-284_storybook-testing/packages/pwa-devdocs/src/peregrine/testing/storybook/index.md
+[Storybook]: https://magento-research.github.io/pwa-studio/peregrine/testing/storybook/
 [Price story]: https://github.com/magento-research/pwa-studio/blob/release/2.0/packages/peregrine/src/Price/__stories__/Price.js
 [Item reference documentation]: https://magento-research.github.io/pwa-studio/peregrine/reference/item/
 [REST API client]: https://magento-research.github.io/pwa-studio/peregrine/reference/rest-api-client/

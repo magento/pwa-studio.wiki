@@ -9,7 +9,7 @@ Use these guidelines for any documentation you create in a Sprint.
 1. Documentation must be in [Markdown][] format.
 1. Documentation files should be created in the following directories:
 
-   * `packages/pwa-devdocs/src/_drafts` (**preferred**)
+   * `pwa-devdocs/src/_drafts` (**preferred**)
    * `packages/peregrine/docs`
    * `packages/peregrine/src/**/_docs_/`
    * `packages/pwa-buildpack/docs`

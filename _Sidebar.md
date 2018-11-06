@@ -1,6 +1,6 @@
 * [ZenHub board](https://app.zenhub.com/workspace/o/magento-research/pwa-studio/boards?repos=137249745) (requires registration)
 * Weekly calls:
-   * Friday, 15:00 UTC (Grooming)
+   * Friday, 16:00 UTC (Grooming)
    * BlueJeans link - https://bluejeans.com/8660352328
    * Recordings - https://goo.gl/2uWUhX
 * Biweekly calls:

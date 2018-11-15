@@ -7,3 +7,7 @@
    * Monday, 16:00 UTC (Demo)
    * BlueJeans link - https://bluejeans.com/8660352328
 * Slack: [#pwa](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
+* Contributing
+  * [Venia Code Requirements](Venia-Code-Requirements)
+  * [Definition of Quality](Definition-of-Quality)
+  * [Dependency Management](Dependency-Management)

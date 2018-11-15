@@ -64,4 +64,4 @@ And finally, if your code is more generally useful to PWAs, and is not specific 
 
 We test with Jest. We test React components with Enzyme. Code contributions should include tests. New code should be 100% covered, or if not 100% covered, should include comments to disable Istanbul coverage and explain why the test cannot reach this branch of code.
 
-[quality]: Definition-Of-Quality.md
+[quality]: Definition-Of-Quality

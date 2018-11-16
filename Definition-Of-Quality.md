@@ -2,14 +2,14 @@
 
 ## Browser Support
 
-- All functionality must work in any browser with more than 5% of market share, according to BrowserList.
+- All functionality must work in any browser with more than 5% of market share, according to [BrowserList](https://browserl.ist/?q=%3E5%25).
 
 ## Performance Metrics
 
 ### Payload Size
 
-- No single asset on a landing page should be larger than 400KB.
-- Total JavaScript payload should not be larger than 500KB.
+- No single asset on a landing page should be larger than 400KB. (only manual check)
+- Total JavaScript payload should not be larger than 500KB. (manual check, or [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer))
 
 ### User Responsiveness
 

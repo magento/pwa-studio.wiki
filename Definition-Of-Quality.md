@@ -8,8 +8,8 @@
 
 ### Payload Size
 
-- No single asset on a landing page should be larger than 400KB. (only manual check)
-- Total JavaScript payload should not be larger than 500KB. (manual check, or [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer))
+- No single asset on a landing page should be larger than 400KB. [bundlesize](https://github.com/siddharthkp/bundlesize)
+- Total JavaScript payload should not be larger than 500KB. (manual check, or [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer) [bundlesize](https://github.com/siddharthkp/bundlesize))
 
 ### User Responsiveness
 

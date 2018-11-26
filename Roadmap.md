@@ -32,22 +32,24 @@ _Continued progress on Development and Shopping experiences as part of Magento 2
 ### Shopping Experience
 * Homepage, Category, Product Details and Checkout (basic)
 * Shipping address and methods (static)
-* Payment methods (check, money order and credit/debit**)
+* Payment methods (check, money order)
 * Basic content (CMS)
 * Basic navigation
 * Account management (create and manage)
-* Purchase History (including order details)
 * Basic offline and device support (web app manifest, service worker)
 # Phase 3 - Planned
 _Current plan for Development and Shopping experiences after Magento 2.3 including completion of Venia PWA storefront with focus on extension support and developer enablement after our first release._
 ### Development Experience
+* Support for Magento Commerce Cloud (Pro) deployment
 * Improved data and content access layer with GraphQL and REST (fallback)
 * Performance improvements (optimization)
 * Additional refactoring and modularity
 ### Shopping Experience
+* Payment methods (credit/debit via Braintree)
+* Purchase history (including order details)
 * Advanced search
 * Sorting and filtering for Category
-* Wish list
+* Wish list (single+multi)
 * Gift registry
 * Coupon codes
 * Subscriptions

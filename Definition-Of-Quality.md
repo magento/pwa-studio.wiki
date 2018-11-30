@@ -13,7 +13,7 @@
 
 ### User Responsiveness
 
-- Time to First Contentful Paint must be under 4 seconds.
+- Time to First Contentful Paint must be under 4 seconds.[Lighthouse](https://github.com/GoogleChrome/lighthouse)
 
 ## UX Requirements
 

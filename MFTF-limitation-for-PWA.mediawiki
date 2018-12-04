@@ -1,5 +1,0 @@
-here the video about cloning magento2 repositry 
-
-here the video about installing dependencies first time after cloning
-
-here the video about installing dependencies in special folder for MFTF 

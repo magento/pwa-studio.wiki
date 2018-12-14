@@ -45,14 +45,14 @@ _Current plan for Development and Shopping experiences after Magento 2.3 includi
 * Performance improvements (optimization)
 * Additional refactoring and modularity
 ### Shopping Experience
-* Payment methods (credit/debit via Braintree)
-* Purchase history (including order details)
-* Advanced search
+* Purchase history (including order details) with Account
 * Sorting and filtering for Category
-* Wish list (single+multi)
+* Payment methods (credit/debit via Braintree)
+* Additional product types (bundled, virtual, gift card)
+* Address management
+* Advanced search
+* Wish lists
 * Gift registry
 * Coupon codes
 * Subscriptions
-* Additional product types (bundled, virtual)
-* Additional payment methods (gift card)
 * Store credit and loyalty (points)

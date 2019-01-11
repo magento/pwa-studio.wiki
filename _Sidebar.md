@@ -3,9 +3,6 @@
    * Friday, 16:00 UTC (Weekly Update)
    * BlueJeans link - https://bluejeans.com/2309838902
    * Recordings - https://goo.gl/2uWUhX
-* Biweekly calls:
-   * TBD (Demo)
-   * BlueJeans link - https://bluejeans.com/8660352328
 * Slack: [#pwa](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
 * Contributing
   * [Venia Code Requirements](Venia-Code-Requirements)

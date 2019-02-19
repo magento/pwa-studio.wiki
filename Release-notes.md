@@ -33,9 +33,9 @@ Branch: https://github.com/magento-research/pwa-studio/tree/release/2.0
 
 ### App-like experience
 
-* Pagination feature added to Venia reference storefront to add app-like navigation for mobile users.
+* Pagination feature added to Venia reference storefront for app-like navigation.
 * Inline checkout implemented in the Venia reference storefront.
-* Simpler account creation and management implemented in Venia.
+* Basic account creation and management implemented in Venia.
 * Loading state implemented to improved the app-like experience.
 
 #### Related documentation updates
@@ -82,7 +82,7 @@ Branch: https://github.com/magento-research/pwa-studio/tree/release/2.0
 
 #### Related documentation updates
 
-* [README][] for the `Magento_UpwardConnector` module
+* [README][] for the `Magento_UpwardConnector` module, which contains Cloud deployment instructions.
 
 [README]: https://github.com/magento-research/magento2-upward-connector
 
@@ -112,7 +112,6 @@ Branch: https://github.com/magento-research/pwa-studio/tree/release/2.0
 
 * [Certificate and Valet+ troubleshooting][] ([#637][])
 * [Tools and Libraries][] ([#621][])
-* [Venia directory structure][]([#487][] [#752][])
 
 [Venia directory structure]: https://magento-research.github.io/pwa-studio/venia-pwa-concept/project-structure/
 [#752]: https://github.com/magento-research/pwa-studio/pull/752
@@ -134,4 +133,4 @@ Branch: https://github.com/magento-research/pwa-studio/tree/release/2.0
 
 ## Notable updates 🤔 
 
-* Magento U - Setup Venia video
+* **Setup Venia storefront** video developed and available in Magento U

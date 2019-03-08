@@ -1,4 +1,4 @@
-# 2019 Roadmap
+# 2019
 _PWA Studio deliverables will continue to focus on delivering improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
 
 # Phase 1 - In Progress
@@ -42,7 +42,7 @@ _Continued focus on developer experience and ease of use by advancing concepts o
 
 ***
 
-# 2018 Roadmap 
+# 2018  
 _Below outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio._
 
 

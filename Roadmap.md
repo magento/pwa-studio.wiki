@@ -1,5 +1,36 @@
+# 2019 Roadmap
+_PWA Studio deliverables will continue to focus on delivering improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
+
+# Phase 1 - In Progress
+_Continued focus on developer experience and ease of use by advancing concepts of modularity and additional developer tools/concepts._
+
+### Development Experience
+* Compatibility with Magento 2.3.1 Release 
+* GraphQL Support
+* Docker Availability 
+* Expansion of Test Coverage
+* Continued Performance and Quality Improvements
+### Shopper Experience
+* Modular Venia 
+* Peregrine Component Library: Definition and Build
+* Extensibility
+
+# Phase 2 - Planning
+### Developer Experience
+* Magento Theme Parity 
+* GraphQL support
+### Shopper Experience
+* Peregrine Component Library: Additional Components
+
+# Phase 3 - Future
+* Page Builder Integration and Availability 
+* Adobe Experience Manager Integration
+* B2B Theming 
+
+***
+
 # 2018 Roadmap 
-_This page outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio. Updated roadmap can be found on the 2019 Roadmap page._
+_Below outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio._
 
 
 # Phase 1 - Complete

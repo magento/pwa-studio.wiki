@@ -1,5 +1,5 @@
 # 2018 Roadmap 
-_This page outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio. Updated roadmap can be found on the 2019 Roadmap page. 
+_This page outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio. Updated roadmap can be found on the 2019 Roadmap page._
 
 
 # Phase 1 - Complete

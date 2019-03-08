@@ -1,3 +1,7 @@
+# 2018 Roadmap 
+_This page outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio. Updated roadmap can be found on the 2019 Roadmap page. 
+
+
 # Phase 1 - Complete
 _Early adoption of PWA Studio and Venia reference storefront (theme) for merchants, partners and developers to start using PWA with Magento._
 ### Development Experience
@@ -37,7 +41,7 @@ _Continued progress on Development and Shopping experiences as part of Magento 2
 * Basic navigation
 * Account management (create and manage)
 * Basic offline and device support (web app manifest, service worker)
-# Phase 3 - In Progress
+# Phase 3 - Complete 
 _Current plan for Development and Shopping experiences after Magento 2.3 including completion of Venia PWA storefront with focus on extension support and developer enablement after our first release._
 ### Development Experience
 * Support for Magento Commerce Cloud (Pro) deployment
@@ -46,13 +50,13 @@ _Current plan for Development and Shopping experiences after Magento 2.3 includi
 * Additional refactoring and modularity
 ### Shopping Experience
 * Purchase history (including order details) with Account
-* Sorting and filtering for Category
+* ~~Sorting and filtering for Category~~
 * Payment methods (credit/debit via Braintree)
-* Additional product types (bundled, virtual, gift card)
-* Address management
+* ~~Additional product types (bundled, virtual, gift card)~~
+* ~~Address management~~
 * Advanced search
-* Wish lists
-* Gift registry
-* Coupon codes
-* Subscriptions
-* Store credit and loyalty (points)
+* ~~Wish lists~~
+* ~~Gift registry~~
+* ~~Coupon codes~~
+* ~~Subscriptions~~
+* ~~Store credit and loyalty (points)~~

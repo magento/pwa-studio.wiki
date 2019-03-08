@@ -12,15 +12,28 @@ _Continued focus on developer experience and ease of use by advancing concepts o
 * Continued Performance and Quality Improvements
 ### Shopper Experience
 * Modular Venia 
-* Peregrine Component Library: Definition and Build
-* Extensibility
+* Peregrine Component Library
+    * Definition and Developer Docs
+    * Migration from Venia to Peregrine Components
+       * Navigation 
+       * Product Detail
+
 
 # Phase 2 - Planning
 ### Developer Experience
 * Magento Theme Parity 
 * GraphQL support
+* Extensibility
+    * Marketplace support
 ### Shopper Experience
-* Peregrine Component Library: Additional Components
+* Peregrine Component Library: 
+    * Forms 
+    * Search
+    * Category Detail 
+    * Checkout
+    * Gallery 
+    * Faceting 
+    * Payment/ Shipping Methods
 
 # Phase 3 - Future
 * Page Builder Integration and Availability 

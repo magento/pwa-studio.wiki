@@ -12,7 +12,7 @@ _Continued focus on developer experience and ease of use by advancing concepts o
 * Continued Performance and Quality Improvements
 ### Shopper Experience
 * Modular Venia 
-* Peregrine Component Library
+* Modular Component Library (Peregrine) 
     * Definition and Developer Docs
     * Migration from Venia to Peregrine Components
        * Navigation 
@@ -26,7 +26,7 @@ _Continued focus on developer experience and ease of use by advancing concepts o
 * Extensibility
     * Marketplace support
 ### Shopper Experience
-* Peregrine Component Library: 
+* Modular Component Library (Peregrine): 
     * Forms 
     * Search
     * Category Detail 

@@ -4,7 +4,7 @@ _PWA Studio deliverables will continue to focus on delivering improvements in th
 # Phase 1 - In Progress
 _Continued focus on developer experience and ease of use by advancing concepts of modularity and additional developer tools/concepts._
 
-~### Development Experience~
+### Development Experience
 ~* Compatibility with Magento 2.3.1 Release~
 ~* GraphQL Support~
 ~* Docker Availability~

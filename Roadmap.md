@@ -11,9 +11,9 @@ _Continued focus on developer experience and ease of use by advancing concepts o
 ~* Expansion of Test Coverage~
 ~* Continued Performance and Quality Improvements~
 ### Shopper Experience
-* Modular Venia 
+~* Modular Venia~ 
 * Modular Component Library (Peregrine) 
-    * Definition and Developer Docs
+    ~* Definition and Developer Docs~
     * Migration from Venia to Peregrine Components
        * Navigation 
        * Product Detail

@@ -23,7 +23,7 @@
   Example: `camelCasedFilename.js`
 
   This is done for consistency and readability.
-  Even files defining a component, such as the Button component, must have lower case file names.
+  Even files defining a component, such as the Button component, must have camel case file names.
 
 * **React component folders must use proper case**
 

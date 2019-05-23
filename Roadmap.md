@@ -1,41 +1,47 @@
 # 2019
 _PWA Studio deliverables will continue to focus on delivering improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
 
-# Phase 1 - In Progress
+# Phase 1 - **Complete**
 _Continued focus on developer experience and ease of use by advancing concepts of modularity and additional developer tools/concepts._
 
-### Development Experience
-~* Compatibility with Magento 2.3.1 Release~
-~* GraphQL Support~
-~* Docker Availability~
-~* Expansion of Test Coverage~
-~* Continued Performance and Quality Improvements~
+~### Development Experience
+* Compatibility with Magento 2.3.1 Release
+* GraphQL Support
+* Docker Availability
+* Expansion of Test Coverage
+* Continued Performance and Quality Improvements
 ### Shopper Experience
-~* Modular Venia~ 
+* Modular Venia
 * Modular Component Library (Peregrine) 
-    ~* Definition and Developer Docs~
-    * Migration from Venia to Peregrine Components
-       * Navigation 
-       * Product Detail
+    * Definition and Developer Docs
+    * Migration from Venia to Peregrine Hook Components
+       * Search~
+     
 
 
-# Phase 2 - Planning
+# Phase 2 - **In Progress**
+_Continued focus on Peregrine Hooks library and Venia refactoring for modularity._ 
 ### Developer Experience
-* Magento Theme Parity 
 * GraphQL support
-* Extensibility
+* Extensibility Discovery
     * Marketplace support
+* Improvements for Project Scaffolding and Setup
 ### Shopper Experience
-* Modular Component Library (Peregrine): 
-    * Forms 
-    * Search
+* Modular Component Library (Peregrine Hooks): 
+    * Product Detail
+    * Navigation
     * Category Detail 
     * Checkout
     * Gallery 
     * Faceting 
     * Payment/ Shipping Methods
+* Venia Component Enhancements
+    * Toast Notifications
+    * Category Filters
+
 
 # Phase 3 - Future
+* Shopper Experience additional features 
 * Page Builder Integration and Availability 
 * Adobe Experience Manager Integration
 * B2B Theming 

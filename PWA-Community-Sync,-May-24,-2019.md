@@ -28,7 +28,7 @@ _Probably not, since it does not change which files Webpack transpiles; it proba
 
 ### 10:25 - 10:30 Layered Navigation and Facet GraphQL
 
-- #797 is in need of a maintainer and advocate
+- https://github.com/magento-research/pwa-studio/pull/797 is in need of a maintainer and advocate
 
 - Layered navigation is in high demand, so it would be a great contribution and raise your profile to help out
 

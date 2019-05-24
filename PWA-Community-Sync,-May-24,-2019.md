@@ -17,18 +17,18 @@ _The idea is that we write functional components and see what patterns emerge_
 
 ### 10:20 - 10:25 Configuration Management with James
 
-- In [#1224]https://github.com/magento-research/pwa-studio/pull/1244 we created a centralized configuration management system based on env vars
+- In [#1224](https://github.com/magento-research/pwa-studio/pull/1244) we created a centralized configuration management system based on env vars
 
 - We are migrating Buildpack tools to use it
 
 - Use it in the "top layer" or initial script to push configuration into your system
 
-- **Does this address [#1247]https://github.com/magento-research/pwa-studio/pull/1247, where variables are not properly encoded into Webpack builds?**  
+- **Does this address [#1247](https://github.com/magento-research/pwa-studio/pull/1247), where variables are not properly encoded into Webpack builds?**  
 _Probably not, since it does not change which files Webpack transpiles; it probably needs to transpile node_modules as well_
 
 ### 10:25 - 10:30 Layered Navigation and Facet GraphQL
 
-- https://github.com/magento-research/pwa-studio/pull/797 is in need of a maintainer and advocate
+- [#797](https://github.com/magento-research/pwa-studio/pull/797) is in need of a maintainer and advocate
 
 - Layered navigation is in high demand, so it would be a great contribution and raise your profile to help out
 

@@ -1,7 +1,7 @@
 # Agenda
 
-### Imagine Recap with Soumya
-### Category Page Hooks with Tommy
-### Configuration Management with James
-### Layered Navigation and Facet GraphQL
+### 10:05 - 10:15 Imagine Recap with Soumya
+### 10:15 - 10:20 Category Page Hooks with Tommy
+### 10:20 - 10:25 Configuration Management with James
+### 10:25 - 10:30 Layered Navigation and Facet GraphQL
 ### Open Floor

@@ -17,7 +17,7 @@ _The idea is that we write functional components and see what patterns emerge_
 
 ### 10:20 - 10:25 Configuration Management with James
 
-- In [#1224](../../pull/1244) we created a centralized configuration management system based on env vars
+- In [#1224](../pull/1244) we created a centralized configuration management system based on env vars
 
 - We are migrating Buildpack tools to use it
 

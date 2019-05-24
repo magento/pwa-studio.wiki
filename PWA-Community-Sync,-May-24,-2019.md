@@ -9,6 +9,11 @@
 
 - GraphQL queries as well
 
+#### Questions
+
+- **Have most of the hooks we're writing migrated to Peregrine?**  
+_The idea is that we write functional components and see what patterns emerge_
+- 
 
 ### 10:20 - 10:25 Configuration Management with James
 ### 10:25 - 10:30 Layered Navigation and Facet GraphQL

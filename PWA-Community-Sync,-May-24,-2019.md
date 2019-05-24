@@ -2,6 +2,14 @@
 
 ### 10:05 - 10:15 Imagine Recap with Soumya
 ### 10:15 - 10:20 Category Page Hooks with Tommy
+
+- Replacing Redux slowly over time
+
+- This time, pagination goes into local state handled by Hooks
+
+- GraphQL queries as well
+
+
 ### 10:20 - 10:25 Configuration Management with James
 ### 10:25 - 10:30 Layered Navigation and Facet GraphQL
 ### Open Floor

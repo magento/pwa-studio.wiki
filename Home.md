@@ -27,7 +27,7 @@ The `pwa-studio` repository is a monorepo that contains the following PWA Studio
     ```
 3.  Install dependencies for all projects
     ```sh
-    npm install
+    yarn install
     ```
 
     **Note:**

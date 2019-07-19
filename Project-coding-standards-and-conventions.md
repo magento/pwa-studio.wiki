@@ -9,6 +9,28 @@
 
 ## File naming and directory structure
 
+* **Library code must be in a `<root>/lib` folder**
+
+  Most of the packages in this project are _libraries:_ they export code that other apps and libraries can import and consume.
+  (Example: `peregrine` is all library code.)
+  Packages containing library code are not responsible for building that code into browser-friendly bundles or transpiling it for older JavaScript engines; the _final consuming app_ is responsible for that.
+  (In this repository, `venia-concept` is the final consuming app.)
+  All code meant to be imported into other code should be put in a `lib/` directory at package root.
+
+* **Source code for the final consuming app must be in a `<root>/src` folder**
+
+  The final consuming app is the root of the dependency tree.
+  It collects all the library and module source code and puts it together into an app which renders a webpage.
+  To render a webpage quickly and on most browsers, the source code must be _built_ into optimized "bundles" using the Buildpack pipeline, Babel, and Webpack.
+  All code meant to be bundled should be put in a `src/` directory at package root, unless that code is imported from another module or package.
+
+* **Build output for the final consuming app must be in a `<root>/dist` folder**
+
+  The final consuming app builds code bundles that must be served by the UPWARD server or another web server.
+  This code will be deployed, uploaded to production systems, and distributed to the devices and browsers of site visitors.
+  All code meant for direct download by users should be put in a `dist/` directory at package root.
+  Buildpack is configured to output build assets to this directory by default.
+
 * **JavaScript files must use the `.js` file extension**
 
   This project does not use TypeScript or ECMAScript modules, so `.ts` and `.mjs` extensions are not used.

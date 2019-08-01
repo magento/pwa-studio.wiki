@@ -52,10 +52,10 @@ See our [Contribution guide][] for the full details on our contribution process.
 
 **Slack channel:** [#pwa][]
 
-[documentation site]: https://magento-research.github.io/pwa-studio/
+[documentation site]: https://pwastudio.io
 [#pwa]: https://magentocommeng.slack.com/messages/C71HNKYS2
-[contribution guide]: https://github.com/magento-research/pwa-studio/blob/master/.github/CONTRIBUTING.md
-[help wanted]: https://github.com/magento-research/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
-[good first issue]: https://github.com/magento-research/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
-[Issues]: https://github.com/magento-research/pwa-studio/issues
-[official contributor]: https://github.com/magento-research/pwa-studio/blob/master/.github/CONTRIBUTING.md
+[contribution guide]: https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md
+[help wanted]: https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
+[good first issue]: https://github.com/magento/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+[Issues]: https://github.com/magento/pwa-studio/issues
+[official contributor]: https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md

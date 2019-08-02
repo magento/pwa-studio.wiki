@@ -49,7 +49,7 @@ _Continued focus on Peregrine Hooks library and Venia refactoring for modularity
 ***
 
 # 2018  
-_Below outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento-research/pwa-studio/wiki/Release-notes) for PWA Studio._
+_Below outlines commitments and roadmap from 2018, which culminated with the [2.0 release](https://github.com/magento/pwa-studio/wiki/Release-notes) for PWA Studio._
 
 
 # Phase 1 - Complete

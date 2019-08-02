@@ -37,7 +37,7 @@ PWA Studio uses [Babel](https://babeljs.io/) to transpile modern JavaScript into
 
 <details><summary>How?</summary>
 
-The 5% rule is enforced by [this code](https://github.com/magento-research/pwa-studio/blob/release/2.0/packages/venia-concept/babel.config.js#L22-L28):
+The 5% rule is enforced by [this code](https://github.com/magento/pwa-studio/blob/release/2.0/packages/venia-concept/babel.config.js#L22-L28):
 
 ```js
 const presetEnvConfig = {

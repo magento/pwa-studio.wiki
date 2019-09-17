@@ -1,19 +1,15 @@
-As part of the Definition of Done, documentation is a necessary part of any Sprint deliverable.
-Use these guidelines for any documentation you create in a Sprint.
+As part of the Definition of Done, documentation is a necessary part of any deliverable.
+Use these guidelines for any documentation you create in a Pull Request.
 
 ## General guidelines
 
 1. Documentation can be in the form of a series of notes for the tech writer to work from.
-1. Documentation you provide does not have to be in a perfect state,
+1. Docs you provide does not have to be in a perfect state,
    but it should provide enough details for the tech writer to write a final draft.
 1. Documentation must be in [Markdown][] format.
-1. Documentation files should be created in the following directories:
-
-   * `pwa-devdocs/src/_drafts` (**preferred**)
-   * `packages/peregrine/docs`
-   * `packages/peregrine/src/**/_docs_/`
-   * `packages/pwa-buildpack/docs`
-
+1. Documentation updates that affect the current release can be made directly to the file.
+1. If a doc update on a file only affects the next release, copy the directory containing the `index.md` file into the `pwa-devdocs/_drafts` directory and make the changes to that draft version.
+1. Documentation that is not ready to be published must be created in the `pwa-devdocs/_drafts` directory.
 1. Break up sentences into separate lines to make the raw markdown easier to read and review.
 
    Example:
@@ -33,21 +29,33 @@ Use these guidelines for any documentation you create in a Sprint.
    [Daring Fireball]: http://daringfireball.net/
    ```
 
-## UI component documentation
+## Component documentation
 
-Every UI component work in the **Peregrine** library should have the following:
+All public API in Peregrine and Venia components require documentation in the source code.
 
-* A [Storybook][] story for the new component.
-  
-  Example: [Price story][]
+Source code documentation must follow [JSDoc][] format so it can be converted into a markdown topic.
 
-* Reference documentation that provides the following information:
+Component documentation must include the following:
 
-  * A summary of the UI component and what it can be used for
-  * A list of props with descriptions for each prop
-  * One or more code examples
+* A description of the function/object
+* A list of any parameters or properties it expects and a description for each
+* A description of the return type (if any)
 
-  Example: [Item reference documentation][]
+Example: [ToastContainer documentation in source code][]
+
+### Generating the markdown
+
+Follow these steps to generate the markdown files from JSDocs in files:
+
+1. Navigate to the `pwa-devdocs` directory
+1. Install the node dependencies: `npm install`
+1. Add the component file path to one of the following files:
+
+   * `pwa-devdocs/scripts/create-reference-docs/config/peregrine/index.js`
+   * `pwa-devdocs/scripts/create-reference-docs/config/venia-concept/index.js`
+
+1. Build the reference docs: `npm run build:reference-doc-snippets`
+1. Auto-generated files will be located in the `pwa-devdocs/src/_include/auto-generated` directory
 
 ## Feature documentation
 
@@ -62,22 +70,8 @@ The documentation must have the following content:
 
 Example: [REST API client][]
 
-## Venia implementation documentation
-
-Since Venia is a reference storefront, we must document how it was put together so that others can learn how to create their own storefront.
-
-Venia implementation documentation should include the following:
-
-* A description of what was implemented and what problem or use case it addresses
-* A description of the general approach for the implementation
-* A list of PWA Studio components/features that were used and how
-* A list of Magento endpoints used in the implementation
-
-Example: [REST checkout flow][]
-
 [Markdown]: https://daringfireball.net/projects/markdown/syntax
 [Storybook]: https://pwastudio.io/peregrine/testing/storybook/
 [Price story]: https://github.com/magento/pwa-studio/blob/release/2.0/packages/peregrine/src/Price/__stories__/Price.js
-[Item reference documentation]: https://pwastudio.io/peregrine/reference/item/
+[ToastContainer documentation in source code]: https://github.com/magento/pwa-studio/blob/develop/packages/venia-ui/lib/components/ToastContainer/toastContainer.js
 [REST API client]: https://pwastudio.io/peregrine/reference/rest-api-client/
-[REST checkout flow]: https://pwastudio.io/venia-pwa-concept/simple-rest-checkout/

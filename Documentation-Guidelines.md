@@ -75,3 +75,4 @@ Example: [REST API client][]
 [Price story]: https://github.com/magento/pwa-studio/blob/release/2.0/packages/peregrine/src/Price/__stories__/Price.js
 [ToastContainer documentation in source code]: https://github.com/magento/pwa-studio/blob/develop/packages/venia-ui/lib/components/ToastContainer/toastContainer.js
 [REST API client]: https://pwastudio.io/peregrine/reference/rest-api-client/
+[JSDoc]: https://devdocs.io/jsdoc/

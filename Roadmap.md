@@ -1,5 +1,7 @@
 # 2019
-_PWA Studio deliverables will continue to focus on delivering improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
+_PWA Studio deliverables will continue to focus on improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
+
+[Previous/Current PWA Studio Release Notes](https://github.com/magento/pwa-studio/wiki/Release-notes)
 
 # Phase 1 - **Complete**
 _Continued focus on developer experience and ease of use by advancing concepts of modularity and additional developer tools/concepts._

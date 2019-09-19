@@ -43,7 +43,9 @@ A [Lighthouse Audit](https://developers.google.com/web/tools/lighthouse/#devtool
 | Throttling | Simulated Slow 4G, 4x CPU Slowdown |
 | Clear Storage | Yes |
 
-1. Run the audit
+5. Run the audit
+
+##### Audit Results
 
 The metrics are reported like so:
 
@@ -66,7 +68,9 @@ A [WebPageTest audit](https://webpagetest.org/) provides measurements for the fo
 | Test Location | Moto G (gen 4)
 | Browser | Moto G4 - Chrome
 
-1. Click `Start Test`
+3. Click `Start Test`
+
+##### Audit Results
 
 The metrics are reported like so:
 

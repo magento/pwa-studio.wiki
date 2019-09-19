@@ -1,4 +1,3 @@
-* [ZenHub board](https://app.zenhub.com/workspace/o/magento-research/pwa-studio/boards?repos=137249745) (requires registration)
 * Weekly calls:
    * Friday, 16:00 UTC (Weekly Update)
    * BlueJeans link - https://bluejeans.com/2309838902

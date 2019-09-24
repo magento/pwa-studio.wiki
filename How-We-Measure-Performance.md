@@ -18,6 +18,8 @@ This document identifies a set of primary application metrics for the Venia refe
 
 The public demo site for the Venia reference PWA storefront is located at https://venia.magento.com.
 
+:memo: Currently we only measure the home page. Soon we will add additional pages such as Category, PDP and additional flows such as Checkout.
+
 ### Lighthouse
 
 A [Lighthouse Audit](https://developers.google.com/web/tools/lighthouse/#devtools) provides measurements for the following primary metrics:

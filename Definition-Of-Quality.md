@@ -1,5 +1,3 @@
-# Definition of Quality for Magento 2.3 Follow-On Release
-
 ## Browser Support
 
 - All functionality must work in any browser with more than 5% of market share, according to [BrowserList](https://browserl.ist/?q=%3E5%25).

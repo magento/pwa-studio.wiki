@@ -8,18 +8,22 @@
 
 ### Payload Size
 
-- No single asset on a landing page should be larger than 400KB. [bundlesize](https://github.com/siddharthkp/bundlesize)
-- Total JavaScript payload should not be larger than 500KB. (manual check, or [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer) [bundlesize](https://github.com/siddharthkp/bundlesize))
+- No single asset on a landing page should be larger than 400KB.
+  Use [bundlesize](https://github.com/siddharthkp/bundlesize) to measure this metric.
+- Total JavaScript payload should not be larger than 500KB.
+  Check this manually or use either [Webpack Bundle Analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer) or [bundlesize](https://github.com/siddharthkp/bundlesize)).
 
 ### User Responsiveness
 
-- Time to First Contentful Paint must be under 4 seconds.[Lighthouse](https://github.com/GoogleChrome/lighthouse)
+- Time to First Contentful Paint must be under 4 seconds.
+  This can be measured using [Lighthouse](https://github.com/GoogleChrome/lighthouse).
 
 ## UX Requirements
 
 ### Viewport
 
-Test only against the 360x460 viewport (portrait mode). Landscape mode and desktop mode are not prioritized.
+Test only against the 360x460 viewport (portrait mode).
+Landscape mode and desktop mode are not prioritized.
 
 ### Appearance
 

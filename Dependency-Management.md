@@ -1,6 +1,7 @@
 # NPM Dependency Management in the PWA Studio Project
 
-PWA Studio is a "monorepo" managed by [lerna](https://github.com/lerna/lerna), a tool for managing multiple NPM packages in a single repo. It contains several NPM packages in its `packages/` folder, each with a `package.json` file, and the root directory contains a `package.json` file which stores mutual dependencies of the child packages.
+PWA Studio is a "monorepo" managed by [lerna](https://github.com/lerna/lerna), a tool for managing multiple NPM packages in a single repo.
+It contains several NPM packages in its `packages/` folder, each with a `package.json` file, and the root directory contains a `package.json` file which stores mutual dependencies of the child packages.
 
 The NPM scripts are designed so that **nearly all operations, even ones for individual packages, should be run from the root directory**.
 
@@ -13,7 +14,7 @@ When you want to add a library to a file in a particular package:
 **First, _always_ add the package to the root level `devDependencies`**. This helps ensure that the packages rely on the same versions of common libraries, so there are no subtle bugs due to incompatibilities, or duplicate dependencies in a bundle. For any new dependency, whether a runtime or dev-only dependency always run this command:
 
     ```sh
-    npm install --save-dev <moduleToAdd>
+    yarn install --save-dev <moduleToAdd>
     ```
   The root package should have no `dependencies`, only `devDependencies`.
   
@@ -23,7 +24,8 @@ Next, you may need to run an additional command to fully install the dependency.
 
 **If the package is used directly in the `@magento/venia-concept` code**, add it to the package root `devDependencies` _and_ to the `dependencies` of the Venia package file.
 
-Venia's frontend code is bundled by Webpack at build time, so it does not import from `node_modules` at runtime. However, Venia is distributed as a self-building package, so all of its frontend and build-time dependencies are `dependencies`.
+Venia's frontend code is bundled by Webpack at build time, so it does not import from `node_modules` at runtime.
+However, Venia is distributed as a self-building package, so all of its frontend and build-time dependencies are `dependencies`.
 
 After [adding to root `devDependencies` as described above](#for-all-dependencies), run this command _from the root directory:_
 
@@ -33,9 +35,15 @@ npx lerna add --scope @magento/venia-concept <moduleToAdd>
 
 ## For Runtime Dependencies
 
-**If the package must `require()` the dependency _at runtime_**, add it to the `dependencies` of the package. Packages like `@magento/pwa-buildpack` and `@magento/upward-js` are distributed individually on NPM, are are meant to work outside the PWA Studio environment. They run in Node, so they will expect the dependency to be present without PWA Studio being installed. These are "production" dependencies.
+**If the package must `require()` the dependency _at runtime_**, add it to the `dependencies` of the package.
+Packages like `@magento/pwa-buildpack` and `@magento/upward-js` are distributed individually on NPM.
+These are meant to work outside the PWA Studio environment.
+They also run in Node, so they will expect the dependency to be present without PWA Studio being installed.
+These are "production" dependencies.
 
-In many projects, the frontend libraries are `devDependencies`, since they are bundled before running in the browser. However, the `@magento/peregrine` package exports ES6 modules, which enables an advanced form of bundle compression called [tree-shaking](https://webpack.js.org/guides/tree-shaking/). When used as ES6 modules, Peregrine files will import their dependencies directly from `node_modules`, so any runtime Peregrine dependencies are "production" dependencies as well.
+In many projects, the frontend libraries are `devDependencies`, since they are bundled before running in the browser.
+However, the `@magento/peregrine` package exports ES6 modules, which enables an advanced form of bundle compression called [tree-shaking](https://webpack.js.org/guides/tree-shaking/).
+When used as ES6 modules, Peregrine files will import their dependencies directly from `node_modules`, so any runtime Peregrine dependencies are "production" dependencies as well.
 
 After [adding to root `devDependencies` as described above](#for-all-dependencies), run this command _from the root directory:_
 

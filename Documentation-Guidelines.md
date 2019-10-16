@@ -1,3 +1,5 @@
+# Documentation guidelines
+
 As part of the Definition of Done, documentation is a necessary part of any deliverable.
 Use these guidelines for any documentation you create in a Pull Request.
 
@@ -18,6 +20,7 @@ Use these guidelines for any documentation you create in a Pull Request.
    The quick brown fox jumps over the lazy dog.
    Grumpy wizards make toxic brew for the evil queen and jack.
    ```
+
 1. Use reference-style links to make the raw markdown easier to read and review.
    Link definitions must be located at the bottom of the page.
 

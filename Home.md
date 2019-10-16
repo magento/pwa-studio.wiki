@@ -31,7 +31,7 @@ The `pwa-studio` repository is a monorepo that contains the following PWA Studio
     ```
 
     **Note:**
-    _Do **not** run `npm install` directly in the project folders under `packages`._
+    _Do **not** run `yarn install` directly in the project folders under `packages`._
 
 ## Roadmap
 

@@ -5,7 +5,7 @@
   - [Mobile first, desktop is low-priority](#mobile-first-desktop-is-low-priority)
   - [Support only the browsers targeted by the Babel build](#support-only-the-browsers-targeted-by-the-babel-build)
   - [Make things in Venia UI, then genericize them in Peregrine](#make-things-in-venia-ui-then-genericize-them-in-peregrine)
-  - [5. Throw errors all the time](#5-throw-errors-all-the-time)
+  - [Throw errors all the time](#5-throw-errors-all-the-time)
 
 PWA Studio is a development system, not a Web app.
 It is a suite of tools for building Web apps and has a lot in common with integrated development environments.

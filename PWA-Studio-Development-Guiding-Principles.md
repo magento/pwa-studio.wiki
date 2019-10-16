@@ -96,7 +96,7 @@ Peregrine is the place where developers can put that high standard for API desig
 
 </details>
 
-## 5. Throw errors all the time
+## Throw errors all the time
 
 Every failure condition in your code must raise an exception.
 For asynchronous cases, return a rejected promise or an emitted error event.

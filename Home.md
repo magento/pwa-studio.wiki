@@ -9,36 +9,26 @@ If you are looking for developer documentation for the individual PWA Studio too
 
 The `pwa-studio` repository is a monorepo that contains the following PWA Studio projects:
 
+*   `babel-preset-plugin` - A Babel preset that lets you use `peregrine` components in your projects
+*   `create-pwa` - A command line tool to quickly create a new PWA storefront
+*   `graphql-cli-validate-magento-pwa-queries` - A command line tool that validates your project's queries with a Magento backend
 *   `peregrine` - An eCommerce component library
 *   `pwa-buildpack` - Tool and library for building and developing a Magento PWA theme
 *   `pwa-devdocs` - The project source for the Magento PWA [documentation site][]
-*   `pwa-module` - The Magento module needed to run Magento PWA themes
+*   `upward-js` - A JavaScript server implementation for UPWARD
+*   `upward-spec` - The specifications for an UPWARD configuration file
 *   `venia-concept` - A reference and proof-of-concept Magento PWA theme built using PWA Studio
+*   `venia-styleguide` - An application that creates a documentation site for the styles used in Venia
+*   `venia-ui` - A UI component library used in the `venia-concept` storefront
 
 ## Setup and installation
 
-1.  Clone the `pwa-studio` repository
-    ```sh
-    git clone git@github.com:magento-research/pwa-studio.git
-    ```
-2.  Navigate to the cloned repository
-    ```sh
-    cd pwa-studio
-    ```
-3.  Install dependencies for all projects
-    ```sh
-    yarn install
-    ```
-
-    **Note:**
-    _Do **not** run `yarn install` directly in the project folders under `packages`._
+See [Venia storefront setup][] to see the project in action.
 
 ## Roadmap
 
 The [Issues][] section in this project lists the planned features and bugs for this project. 
 Labels on each issue provide information on the nature of the issue and the package(s) affected.
-
-If you become an [official contributor][], you will receive an invitation to join our backlog grooming sessions and have direct influce over the product roadmap.
 
 ## Contribute to the project
 
@@ -58,4 +48,4 @@ See our [Contribution guide][] for the full details on our contribution process.
 [help wanted]: https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
 [good first issue]: https://github.com/magento/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 [Issues]: https://github.com/magento/pwa-studio/issues
-[official contributor]: https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md
+[venia storefront setup]: https://magento.github.io/pwa-studio/venia-pwa-concept/setup/

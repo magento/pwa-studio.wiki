@@ -1,50 +1,51 @@
-# 2019
-_PWA Studio deliverables will continue to focus on improvements in the areas of developer and shopper experience. Where 2018 created a great foundation, providing a baseline toolset for developers to begin creating their own PWAs, we are committed to advancing themes of: ease of use, implementation, and unlocking additional features in a PWA shopper experience._
+# 2020
+_While 2019 featured a host of improvements focused on the developer experience and the tools and libraries for PWA Studio, 2020 will bring a renewed focus on the shopper experience. The Venia reference storefront requires additional functionality/features to showcase a best-in-class example of a progressive web application for a robust web storefront. The core team focus for 1H 2020 will be on delivery of Venia features in order to ensure developers have a more complete storefront to begin their own builds from. Additionally, it will provide merchants with a more robust example of what's possible with a PWA Studio developed storefront._
 
-[Previous/Current PWA Studio Release Notes](https://github.com/magento/pwa-studio/wiki/Release-notes)
+[PWA Studio Release Notes](https://github.com/magento/pwa-studio/wiki/Release-notes)
 
-# Current Priorities (Q3-Q4 2019) 
-_Upcoming releases will focus on maturation of the Peregrine library of modular components. Additionally, we'll continue to focus on developer experience with improvements to build tools and scaffolding. Detailed information can be found in our milestones view from the PWA Studio backlog_
+# Current Priorities (Q1-Q2 2020) 
+_We'll focus on launching new Venia features and optimizing the existing experiences to create compelling storefront experiences. Most importantly, the new feature development will also focus on desktop experience (where Venia has previously prioritized a mobile first approach). We'll also introduce a new framework for extensibility that will improve the experience for customization and third party development of extensions on PWA Studio. And of course, we'll continue to focus on efforts to improve quality, scalability, and performance throughout the year._
 
 ### Developer Experience
-* Improvements for build tools
-* Scaffolding 
-* Continue GraphQL consumption/adoption
-* Marketplace Extension support
-* Performance optimizations
-* Expansion of Test Coverage
+* ~~Scaffolding~~ (5.0.0 Release)
+* Extensibility
+* Marketplace Extension Support
+* SEO/SEM Tooling
+* Performance Optimizations
 * Bug Fixes 
 ### Shopper Experience
-* Modular Component Library (Peregrine)
-    * Definition and Developer Docs
-    * Extracting Venia Component logic into Peregrine Hooks
-    * Rebinding components to consume context
-    * Replace connected components with context hooks
-    * Replace remaining redux selectors with derived state values
-
-* Venia Storefront
-    * Feature gap coverage w/ UX/UI research and design (Wishlists, My Account, Full Checkout, Ratings and Reviews)
-    * Design improvements for existing components and workflows
+* Layered Navigation 
+* Cart Experience 
+* Checkout Experience 
+* Gift Cards
+* Coupons 
+* Shipping Estimates 
+* Shipping Methods 
+* Venia Style Guide 
+* Design improvements for existing components and workflows
 
 ### Pagebuilder and PWA Studio 
-* Initial Proof of Concept and tech demo delivery 
-* Alpha and Beta release planning
+* ~~Pagebuilder Integration~~ (5.0.0 Release) 
 
-# Up Next (Q1-Q2 2020)
+# Up Next (Q2-Q3 2020)
 _Continued focus on Peregrine Hooks library and Venia refactoring for modularity._ 
 ### Developer Experience
-* Continue GraphQL consumption/adoption
+* Magento Cloud Optimizations
 * Extensibility Improvements
-* Build and Pipeline Improvements
+* Scaffolding Improvments 
 ### Shopper Experience
-* Venia Component Enhancements
-* Push Notification Improvements
-* Online/Offline Improvements
+* My Account
+* Wishlists 
+* Bundled Product 
+* Virtual Product 
+* Downloadable Product 
+* Homepage Optimizations
+* I18n/L10n Support (Language/Currency) 
 
 
 # Future Consideration/Discovery (Mid-Late 2020)
-* Shopper Experience additional features 
-* Improvements to Page Builder Integration 
+* Product Recommendations 
+* Ratings and Reviews
 * Integration for Magento Admin
 * Adobe Experience Manager Integration
 * B2B Theming 

@@ -27,7 +27,7 @@ See [Venia storefront setup][] to see the project in action.
 
 ## Roadmap
 
-The [Roadmap][] page in this project lists the planned features and current focus for the PWA Studio core team. 
+The [Roadmap](https://github.com/magento/pwa-studio/wiki/Roadmap) page in this project lists the planned features and current focus for the PWA Studio core team. 
 
 
 ## Contribute to the project

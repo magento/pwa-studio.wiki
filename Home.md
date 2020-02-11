@@ -27,8 +27,8 @@ See [Venia storefront setup][] to see the project in action.
 
 ## Roadmap
 
-The [Issues][] section in this project lists the planned features and bugs for this project. 
-Labels on each issue provide information on the nature of the issue and the package(s) affected.
+The [Roadmap][https://github.com/magento/pwa-studio/wiki/Roadmap] page in this project lists the planned features and current focus for the PWA Studio core team. 
+
 
 ## Contribute to the project
 

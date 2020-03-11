@@ -203,9 +203,7 @@ Keep stories for a component inside that component's folder to preserve isolatio
 
 ### Talon file definition
 
-A talon is defined in `peregrine` in a parallel path to `venia-ui`:
-
-A component defined at 
+A talon is defined in `peregrine` in a parallel path to `venia-ui`. For example, a component defined at 
 
 `/packages/venia-ui/lib/components/MyComponent/...` 
 
@@ -219,10 +217,10 @@ A talon accepts a single object as an argument and returns a single object:
 
 ```js
 const talonProps = { ... };
-const { ... } = useMyTalon(talon)
+const { ... } = useMyTalon(talonProps)
 ```
 
-### Passing graphql operations to a talon
+### Passing GraphQL operations to a talon
 
 Pass queries and mutations to a talon with `queries` and `mutations` properties:
 

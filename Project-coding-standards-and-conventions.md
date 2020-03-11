@@ -19,6 +19,10 @@
     - [Sub-components are defined in files in a component's root directory or created in their own folders](#sub-components-are-defined-in-files-in-a-components-root-directory-or-created-in-their-own-folders)
     - [Create component tests in the `__tests__` folder](#create-component-tests-in-the-tests-folder)
     - [Create storybook tests in the `__stories__` folder](#create-storybook-tests-in-the-stories-folder)
+  - [Talons](#talons)
+    - [Talon file definition](#talon-file-definition)
+    - [Talon signature](#talon-signature)
+    - [Passing graphql operations to a talon](#passing-graphql-operations-to-a-talon)
   - [Root components](#root-components)
     - [Root components are defined in the `RootComponents` directory](#root-components-are-defined-in-the-rootcomponents-directory)
     - [Root components are defined with comments that identify them as entry points for a page type](#root-components-are-defined-with-comments-that-identify-them-as-entry-points-for-a-page-type)
@@ -116,6 +120,8 @@ Wrapping these components with [Higher-Order Component][] allows them to connect
 Data from the GraphQL API is `snake_case` and all other property and variable names are `camelCase`.
 This helps to visually distinguish between internal variable names and data objects from the API.
 
+### 
+
 ## React components
 
 ### Each React component is contained in a single folder
@@ -192,6 +198,44 @@ Keep stories for a component inside that component's folder to preserve isolatio
 
 [Jest]: https://jestjs.io/
 [Storybook]: https://storybook.js.org/
+
+## Talons
+
+### Talon file definition
+
+A talon is defined in `peregrine` in a parallel path to `venia-ui`:
+
+A component defined at 
+
+`/packages/venia-ui/lib/components/MyComponent/...` 
+
+would have talons defined at 
+
+`/packages/peregrine/lib/talons/MyComponent/...`
+
+### Talon signature
+
+A talon accepts a single object as an argument and returns a single object:
+
+```js
+const talonProps = { ... };
+const { ... } = useMyTalon(talon)
+```
+
+### Passing graphql operations to a talon
+
+Pass queries and mutations to a talon with `queries` and `mutations` properties:
+
+```js
+useMyTalon({
+    queries: {
+        myTalonQuery
+    },
+    mutations: {
+        myTalonMutation
+    }
+})
+```
 
 ## Root components
 

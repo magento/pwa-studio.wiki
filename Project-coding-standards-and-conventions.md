@@ -46,6 +46,8 @@
   - [Application drivers](#application-drivers)
     - [Application drivers are located in the `drivers` directory](#application-drivers-are-located-in-the-drivers-directory)
     - [Application drivers should include an Adapter component which connects a React application to all drivers](#application-drivers-should-include-an-adapter-component-which-connects-a-react-application-to-all-drivers)
+  - [Apollo GraphQL](#apollo-graphql)
+    - [Mutation PII Cheat Sheet](#mutation-pii-cheat-sheet) 
 
 ## File naming and directory structure
 
@@ -398,3 +400,16 @@ The current driver utilities rely on ancestor components to work.
 For example, a Link element requires an ancestor `react-router` component, a Query element requires an ancestor `apollo` component, and a Redux connection require a Redux store registered at the top level.
 
 If possible, create a single component which adds all those dependencies and then render its children.
+
+## Apollo GraphQL
+
+### Mutation PII Cheat Sheet
+
+Here's a handy mutation PII cheat sheet:
+
+| Outgoing parameters contain PII? | GraphQL response updates a cache item? | Solution |
+| --- | --- | --- |
+| T | T | Use the `@connection` directive |
+| T | F | Set `fetchPolicy` to `no-cache`  |
+| F | T | **Don't** use `no-cache`; The `@connection` directive is optional (not needed) |
+| F | F | Set `fetchPolicy` to `no-cache` |

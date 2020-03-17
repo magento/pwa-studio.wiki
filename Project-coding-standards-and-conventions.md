@@ -48,6 +48,7 @@
     - [Application drivers should include an Adapter component which connects a React application to all drivers](#application-drivers-should-include-an-adapter-component-which-connects-a-react-application-to-all-drivers)
   - [Apollo GraphQL](#apollo-graphql)
     - [Mutation PII Cheat Sheet](#mutation-pii-cheat-sheet) 
+    - [GraphQL File Location and Naming](#graphql-file-location-and-naming)
 
 ## File naming and directory structure
 
@@ -413,3 +414,18 @@ Here's a handy mutation PII cheat sheet:
 | T | F | Set `fetchPolicy` to `no-cache`  |
 | F | T | **Don't** use `no-cache`; The `@connection` directive is optional (not needed) |
 | F | F | Set `fetchPolicy` to `no-cache` |
+
+### GraphQL File Location and Naming
+
+Assuming a component named `Foo`, fragments are defined in `fooFragments.gql.js` and queries/mutations/resolvers in `foo.gql.js`.
+
+```
+components
+  Foo
+    foo.css
+    foo.gql.js
+    foo.js
+    fooFragments.gql.js
+    index.js
+```
+

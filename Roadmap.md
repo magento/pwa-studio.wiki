@@ -20,17 +20,17 @@ _We'll continue to focus on launching new Venia features and optimizing the exis
 ### Shopper Experience
 * Mini-Cart Refactor
 * My Account
-> Profile/Account Info
-> Order History
-> Address Book 
-> Wishlists
-> Stored Payment Method(s)
-> Communication Preferences 
+   * Profile/Account Info
+   * Order History
+   * Address Book 
+   * Wishlists
+   * Stored Payment Method(s)
+   * Communication Preferences 
 * Additional Product Type Support
-> Grouped Product(s)
-> Bundled Product(s) 
-> Virtual Product(s) 
-> Downloadable Product(s) 
+   * Grouped Product(s)
+   * Bundled Product(s) 
+   * Virtual Product(s) 
+   * Downloadable Product(s) 
 * Mega-Menu (Desktop) 
 * Product Recommendations 
 * Accessibility 

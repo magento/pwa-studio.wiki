@@ -25,7 +25,7 @@ _We'll continue to focus on launching new Venia features and optimizing the exis
    * Address Book 
    * Wishlists
    * Stored Payment Method(s)
-   * Communication Preferences 
+   * Communication Preferences (Newsletter Opt-in/out)
 * Additional Product Type Support
    * Grouped Product(s)
    * Bundled Product(s) 

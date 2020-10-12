@@ -19,15 +19,16 @@ The Release to Market (RTM) release is the initial release candidate.
 ### RTM Checklist
 
 - [ ] Cut a new git branch based from `develop` named `release/X.Y.Z`
-- [ ] Author Release Notes
+- [ ] Inform docs that they can begin authoring the Release Notes
 - [ ] Update `magento-compatibility.js`
   - Note: PWA Studio releases must be compatible with the most recent two (2) versions of the Magento backend
 - [ ] Merge the Release Notes and `magento-compatibility.js` into `release/X.Y.Z`
-- [ ] Approve and sign off on the build
+- [ ] Have QA approve and sign off on the build
 - [ ] Tag `rc-1` to packages and publish packages to NPM
   - Note: This is an automated process. See internal "PWA release automation" wiki page
 - [ ] Verify the automated AWS deploy and scale configuration were created successfully
 - [ ] Deploy to Magento Cloud Staging
+- [ ] QA has approved the RTM release
 
 ### GA Checklist
 

@@ -2,19 +2,19 @@
 
 This document details the process to perform a release of PWA Studio.
 
-There are two "stages" of release: Release to Market or "RTM", and General Availability or "GA".
+There are two "stages" of release: Release to Marketing or "RTM", and General Availability or "GA".
 
 ## Create a Release Checklist for this Release
 
 - [ ] Copy and paste the markdown of this file into a text editor
-- [ ] Replace all occurences of `X.Y.Z` in the file with the version you are releasing. Ex: `8.0.0`
+- [ ] Replace all occurrences of `X.Y.Z` in the file with the version you are releasing. Ex: `8.0.0`
 - [ ] Copy the updated contents of the file
 - [ ] Create a new issue in the PWA Studio repository titled "Release X.Y.Z Checklist"
 - [ ] Paste the contents of your release's checklist as the body of the issue
 
-## Release to Market
+## Release to Marketing
 
-The Release to Market (RTM) release is the initial release candidate.
+The Release to Marketing (RTM) release is the initial release candidate.
 
 ### RTM Checklist
 

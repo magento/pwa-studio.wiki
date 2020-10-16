@@ -3,7 +3,7 @@ While 2019 featured a host of improvements focused on the developer experience a
 
 [PWA Studio Release Notes](https://github.com/magento/pwa-studio/wiki/Release-notes)
 
-# Current Priorities (2H 2020: Q4) 
+# In Progress (2H 2020: Q4) 
 _We'll continue to focus on launching new Venia features and optimizing the existing Venia reference storefront to create compelling shopper experiences. The new feature development will most importantly focus on desktop experience (where Venia has previously prioritized a mobile-first approach). We'll continue the role out of the newly delivered extensibility framework, including additional documentation and tutorials. We'll also revisit previous Studio areas to ensure we are delivering the tools and frameworks necessary for best-in-class storefront management and operations. 
 
 ### Developer Experience
@@ -21,7 +21,7 @@ _We'll continue to focus on launching new Venia features and optimizing the exis
    * Communication Preferences (Newsletter Opt-in/out)
 * Product Recommendations (TBD)
 
-# Up Next (1H 2021)
+# Backlog (1H 2021)
 _Continued focus on B2C features and discovery and planning for the B2B reference storefront._ 
 ### Developer Experience
 * Scaffolding Improvements
@@ -42,7 +42,7 @@ _Continued focus on B2C features and discovery and planning for the B2B referenc
 * Accessibility (Updates)
 * Push Notifications
 
-# Future (2H 2021)
+# Planning (2H 2021)
 
 ### Additional Focus
 * B2B Reference Storefront

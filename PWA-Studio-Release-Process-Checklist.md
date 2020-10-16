@@ -20,6 +20,7 @@ The Release to Marketing (RTM) release is the initial release candidate.
 
 - [ ] Cut a new git branch based from `develop` named `release/X.Y.Z`
 - [ ] Inform docs that they can begin authoring the Release Notes
+- [ ] Set the "Fix Version" of all tickets in the "Ready for Release" column to "PWA-X.Y.Z"
 - [ ] Update `magento-compatibility.js`
   - Note: PWA Studio releases must be compatible with the most recent two (2) versions of the Magento backend
 - [ ] Merge the Release Notes and `magento-compatibility.js` into `release/X.Y.Z`
@@ -52,7 +53,7 @@ The General Availability (GA) release is the final release candidate.
 ## Post-Release Cleanup
 
 - [ ] Identify JIRA tickets in "Ready for Release" that were included in this release
-- [ ] Ensure the `fixVersion` for these tickets is set to `PWA-X.Y.Z`
+- [ ] Ensure the "Fix Version" for these tickets is set to `PWA-X.Y.Z`
 - [ ] Bulk edit these tickets and move them to "Done"
   - [ ] Select a resolution of "Fixed" and add a comment: "Released in version X.Y.Z."
 - [ ] Go to "Releases" in JIRA, find "PWA-X.Y.Z" and click `Actions` > `Release`

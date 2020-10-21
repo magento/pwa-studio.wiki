@@ -8,3 +8,4 @@
   * [Venia Code Requirements](Venia-Code-Requirements)
   * [Definition of Quality](Definition-of-Quality)
   * [Dependency Management](Dependency-Management)
+  * [Backlog](https://github.com/magento/pwa-studio/projects/3)

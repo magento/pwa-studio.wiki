@@ -1,6 +1,6 @@
 * Weekly calls:
    * Friday, 15:00 UTC (Weekly Update)
-   * BlueJeans link - https://bluejeans.com/1186297938
+   * BlueJeans link - https://bluejeans.com/802041536
    * Recordings - https://goo.gl/2uWUhX
 * Slack: [#pwa](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
 * Contributing

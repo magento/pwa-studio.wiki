@@ -17,7 +17,6 @@ We'll continue to focus on launching new Venia features and optimizing the exist
    * Order History
    * Address Book 
    * Stored Payment Method(s)
-   * Communication Preferences (Newsletter Opt-in/out)
 * Product Recommendations (WIP)
 
 # Backlog (1H 2021)

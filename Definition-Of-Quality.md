@@ -1,6 +1,9 @@
 ## Browser Support
 
-- All functionality must work in any browser with more than 5% of market share, according to [BrowserList](https://browserl.ist/?q=%3E5%25).
+All functionality must work in any browser listed in the following queries:
+
+- [Can I use Service Workers?](https://caniuse.com/?search=service%20workers)
+- [Can I use CSS Grid?](https://caniuse.com/?search=css%20grid)
 
 ## Performance Metrics
 

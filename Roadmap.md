@@ -3,16 +3,18 @@ In 2021, we'll continue to focus on launching new Venia features and optimizing 
 
 ### Developer Experience
 * Internationalization and Localization **[9.0.0]**
-* Multi-Store (WIP)
+* Multi-Store - single domain **[10.0.0]**
 * Extensibility (Additional Documentation and Tutorials) **[9.0.0]**
-* Lighthouse Optimizations (Performance)
+* Lighthouse Optimizations (Performance) **[10.0.0]**
+* Additional Payment Support (Check/Money Order) **[10.0.0]**
 ### Shopper Experience
 * My Account (Phase 1) **[9.0.0]**
    * Profile/Account Info
    * Order History
    * Address Book 
    * Stored Payment Method(s)
-* Product Recommendations (WIP)
+* Desktop optimization with Mega-Menu **[10.0.0]** 
+* Product Recommendations ([done](https://magento.github.io/pwa-studio/product-recs/?_ga=2.190488811.1547916947.1617301616-1090054506.1537890237))
 
 # Backlog (1H 2021)
 _Continued focus on B2C features and discovery and planning for the B2B reference storefront._ 

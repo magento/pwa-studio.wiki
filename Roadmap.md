@@ -35,6 +35,7 @@ Enabling the most common developer and shopper scenarios for B2C
    * product attributes settings 
 
 # Planning (2H 2021)
+Expanding native support for more complex B2C scenarios 
 
 ### Developer Experience
 * Integrated SSR🤞🏻

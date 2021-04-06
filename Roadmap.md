@@ -27,7 +27,6 @@ Enabling the most common developer and shopper scenarios for B2C
    * Price Range/As low as
    * Special Price 
    * Catalog Sales Promo Price 
-   * Downloadable Product(s) 
 * My Account (Phase 2)
    * Wishlists (incl. multiple) (WIP)
 * Product Attributes Support

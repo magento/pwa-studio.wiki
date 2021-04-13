@@ -41,8 +41,8 @@ See our [Contribution guide][] for the full details on our contribution process.
 ## Contact us
 
 **Slack channel:** [#pwa]
-* **Office Hours Bi-weekly call** Every odd week on Tuesday at 10AM CDT [join](https://bluejeans.com/372702377) 
-* **Community Meeting** Every even week on Tuesday at 10AM CDT [join](https://bluejeans.com/802041536)
+* **Office Hours Bi-weekly call** Every odd week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/372702377) 
+* **Community Meeting** Every even week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/802041536)
 
 [documentation site]: https://pwastudio.io
 [#pwa]: https://magentocommeng.slack.com/messages/C71HNKYS2

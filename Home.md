@@ -40,12 +40,12 @@ See our [Contribution guide][] for the full details on our contribution process.
 
 ## Contact us
 
-**Slack channel:** [#pwa]
+**Slack channel:** [#pwa]: https://magentocommeng.slack.com/messages/C71HNKYS2
 * **Office Hours Bi-weekly call** Every odd week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/372702377) 
 * **Community Meeting** Every even week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/802041536)
 
-[documentation site]: https://pwastudio.io
-[#pwa]: https://magentocommeng.slack.com/messages/C71HNKYS2
+## Resources
+[devdocs site]: https://pwastudio.io
 [contribution guide]: https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md
 [help wanted]: https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22
 [good first issue]: https://github.com/magento/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22

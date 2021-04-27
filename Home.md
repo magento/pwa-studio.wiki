@@ -43,6 +43,8 @@ See our [Contribution guide][] for the full details on our contribution process.
 **Slack channel:** [#pwa](https://magentocommeng.slack.com/messages/C71HNKYS2)
 * **Office Hours Bi-weekly call** Every odd week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/372702377) 
 * **Community Meeting** Every even week on Tuesday at 10AM CDT  -- [join](https://bluejeans.com/802041536)
+* Public Calendar with meetings -- [open](https://calendar.google.com/calendar/embed?src=64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com&ctz=America%2FChicago)
+* Add Public calendar to your Calendar App -- [download](https://calendar.google.com/calendar/ical/64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com/public/basic.ics)
 
 ## Resources
 1. [devdocs site](https://pwastudio.io)

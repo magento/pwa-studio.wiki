@@ -23,7 +23,7 @@ The `pwa-studio` repository is a monorepo that contains the following PWA Studio
 
 ## Setup and installation
 
-See [Venia storefront setup][] to see the project in action.
+See [Venia storefront](https://venia.magento.com) to see the project in action.
 
 ## Roadmap
 

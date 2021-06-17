@@ -19,19 +19,20 @@ In 2021, we'll continue to focus on launching new Venia features and optimizing 
 # Coming next (1H 2021)
 Enabling the most common developer and shopper scenarios for B2C
 ### Developer Experience
-* Global CSS styling - aka theming (WIP)
+* Global CSS styling - aka theming ([Architectural Proposal](https://github.com/magento/pwa-studio/wiki/Theming-Proposal))
 * Payments Extensibility (WIP)
-* Shipping Extensibility
+* My Account (Phase 2)
+   * Wishlists (incl. multiple) (WIP)
 ### Shopper Experience
+* Product Attributes Support
+   * default product attributes on PDP
+   * product attributes settings 
+* Add to Cart and Swatches
 * Catalog Prices Support
    * Price Range/As low as
    * Special Price 
    * Catalog Sales Promo Price 
-* My Account (Phase 2)
-   * Wishlists (incl. multiple) (WIP)
-* Product Attributes Support
-   * default product attributes on PDP
-   * product attributes settings 
+* Shipping Extensibility
 
 # Planning (2H 2021)
 Expanding native support for more complex B2C scenarios 

@@ -19,7 +19,7 @@ In 2021, we'll continue to focus on launching new Venia features and optimizing 
 # Coming next (1H 2021)
 Enabling the most common developer and shopper scenarios for B2C
 ### Developer Experience
-* Global CSS styling - aka theming ([Architectural Proposal](https://github.com/magento/pwa-studio/wiki/Theming-Proposal))
+* Global CSS styling - aka theming ([Architectural Proposal](https://github.com/magento/pwa-studio/discussions/3241))
 * Payments Extensibility (WIP)
 ### Shopper Experience
 * My Account (Phase 2)

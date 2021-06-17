@@ -21,9 +21,9 @@ Enabling the most common developer and shopper scenarios for B2C
 ### Developer Experience
 * Global CSS styling - aka theming ([Architectural Proposal](https://github.com/magento/pwa-studio/wiki/Theming-Proposal))
 * Payments Extensibility (WIP)
+### Shopper Experience
 * My Account (Phase 2)
    * Wishlists (incl. multiple) (WIP)
-### Shopper Experience
 * Product Attributes Support
    * default product attributes on PDP
    * product attributes settings 

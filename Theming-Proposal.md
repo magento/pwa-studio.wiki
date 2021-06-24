@@ -394,3 +394,152 @@ const addRulesets = ({ addComponents, theme }) => {
 const ID = "card"
 module.exports = [ID, addRulesets]
 ```
+
+## Example scenario
+
+### Current workflow
+
+Currently, to change a Venia component's presentation, developers need to replace the classnames applied to that component. To do this without taking over component source code, they can use our Targetables APIs to replace classnames at build time. The following simplified example demonstrates how this process works.
+
+#### PWA Studio's code
+
+```jsx
+/* textInput.js */
+import defaultClasses from "./textInput.css"
+
+const TextInput = props => {
+    const classes = useStyle(defaultClasses, props.classes)
+
+    return (
+        <input className={classes.root} type="text">
+    )
+}
+```
+
+```css
+/* textInput.css */
+.root {
+    border-radius: 4px;
+    height: 40px;
+}
+```
+
+```jsx
+/* button.js */
+import defaultClasses from "./button.css"
+
+const Button = props => {
+    const classes = useStyle(defaultClasses, props.classes)
+
+    return (
+        <input className={classes.root} type="text">
+    )
+}
+```
+
+```css
+/* button.css */
+.root {
+    border-radius: 4px;
+    height: 40px;
+}
+```
+
+#### Developer's code
+
+```js
+/* local-intercept.js */
+const { Targetables } = require("@magento/pwa-buildpack")
+
+module.exports = targets => {
+    const targetables = Targetables.using(targets)
+
+    // override TextInput classes
+    const TextInput = targetables.reactComponent(
+        "@magento/venia-ui/lib/components/TextInput/textInput.js"
+    )
+    const inputClasses = TextInput.addImport(
+        "inputClasses from 'src/custom/textInput.css'"
+    )
+    TextInput.setJSXProps(
+        "<input>",
+        `${inputClasses}.root`
+    )
+
+    // override Button classes
+    const Button = targetables.reactComponent(
+        "@magento/venia-ui/lib/components/Button/button.js"
+    )
+    const buttonClasses = Button.addImport(
+        "buttonClasses from 'src/custom/button.css'"
+    )
+    Button.setJSXProps(
+        "<input>",
+        `${buttonClasses}.root`
+    )
+}
+```
+
+```css
+/* src/custom/textInput.css */
+.root {
+    border-radius: 0px;
+    height: 48px;
+}
+```
+
+```css
+/* src/custom/button.css */
+.root {
+    border-radius: 0px;
+    height: 48px;
+}
+```
+
+### Proposed workflow
+
+As proposed, to change a Venia component's presentation, developers would typically only need to change values in the Tailwind configuration file, which would automatically propagate to the Venia component. (For more extreme customizations, the Targetable APIs are still available.) The following example demonstrates how this process works.
+
+#### PWA Studio's code
+
+```jsx
+/* textInput.js */
+import defaultClasses from "./textInput.css"
+
+const TextInput = props => {
+    const classes = useStyle(defaultClasses, props.classes)
+
+    return (
+        <input className={classes.root} type="text">
+    )
+}
+```
+
+```css
+/* textInput.css */
+.root {
+    composes: height-controls;
+    composes: rounded-controls;
+}
+```
+
+#### Developer's code
+
+```js
+/* tailwind.config.js */
+const config = {
+    presets: [venia],
+    theme: {
+        extend: {
+            borderRadius: {
+                controls: "0px"
+            },
+            height: {
+                controls: "48px"
+            }
+        }
+    }
+}
+
+module.exports = config
+```

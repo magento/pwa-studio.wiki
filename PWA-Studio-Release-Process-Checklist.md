@@ -22,7 +22,7 @@ The Release to Marketing (RTM) release is the initial release candidate.
 - [ ] Inform docs that they can begin authoring the Release Notes
 - [ ] Set the "Fix Version" of all tickets in the "Ready for Release" column to "PWA-X.Y.Z"
 - [ ] Update `magento-compatibility.js`
-  - Note: PWA Studio releases must be compatible with the most recent two (2) versions of the Magento backend
+  - Note: PWA Studio releases must be compatible with the most recent version of the Magento backend
 - [ ] Merge the Release Notes and `magento-compatibility.js` into `release/X.Y.Z`
 - [ ] Have QA approve and sign off on the build
 - [ ] Tag `rc-1` to packages and publish packages to NPM

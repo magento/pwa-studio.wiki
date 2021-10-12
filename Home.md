@@ -48,8 +48,10 @@ See our [Contribution guide][] for the full details on our contribution process.
 
 ## Resources
 1. [devdocs site](https://pwastudio.io)
-2. [contribution guide](https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md)
-3. [help wanted](https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
-4. [good first issue]( https://github.com/magento/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-5. [community backlog]( https://github.com/magento/pwa-studio/issues)
-6. [venia storefront setup]( https://magento.github.io/pwa-studio/venia-pwa-concept/setup)
+2. [PWA Features](https://magento.github.io/pwa-studio/technologies/features)
+3. [contribution guide](https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md)
+4. [help wanted](https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+5. [good first issue]( https://github.com/magento/pwa-studio/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+6. [community backlog]( https://github.com/magento/pwa-studio/issues)
+7. [venia storefront setup]( https://magento.github.io/pwa-studio/venia-pwa-concept/setup)
+

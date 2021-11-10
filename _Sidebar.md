@@ -2,7 +2,7 @@
    * Wednesday, 15:00 UTC (Weekly Update)
    * Link to connect - https://bit.ly/32PRY3t
    * Recordings - https://goo.gl/2uWUhX
-* Slack: [#pwa](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
+* Slack: [#pwa](https://www.adobe.io/open/magento/slack) Join #pwa
 * Contributing
   * [Project coding standards and conventions](Project-coding-standards-and-conventions)
   * [Venia Code Requirements](Venia-Code-Requirements)

@@ -4,18 +4,16 @@ In 2021, we'll continue to focus on launching new Venia features and optimizing 
 https://github.com/magento/pwa-studio/releases
 # In Progress (2H 2021)
 1. Storefront features
-* Add to cart on listing page
 * Product swatches on listing page
 * Custom product attributes
 * Customer segmentation and Dynamic Blocks (Commerce)
 * Staging preview for Venia 
 * Magento default pages (Newsletter, About Us etc.)
+* ReCaptcha support
 2. Performance optimizations
-* Reduced layout shift with shimmer layout for product details, product listing and home pages 
-* Page Builder content (Banner and Slider) optimization
-* SEO and Best Practices Lighthouse Improvements 
+* Page Builder content - image meta data
+* GQL Optimization
 3. Theming
-* Tailwind Framework ([Architectural Proposal](https://github.com/magento/pwa-studio/discussions/3241))
 * Base theme as a OOB PWA Studio theme 
 
 # Planning (1H 2022)

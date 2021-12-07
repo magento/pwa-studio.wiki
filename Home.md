@@ -41,7 +41,7 @@ See our [Contribution guide][] for the full details on our contribution process.
 ## Contact us
 
 **Slack channel:** [#pwa](https://magentocommeng.slack.com/messages/C71HNKYS2)
-* **Office Hours Bi-weekly call** Every odd week on Wednesday at 10AM CDT  -- [join](https://bit.ly/3oCM4xc) 
+* **Office Hours Bi-weekly call** - Cancelled
 * **Community Meeting** Every even week on Wednesday at 10AM CDT  -- [join](https://bit.ly/2QzWgJW)
 * Public Calendar with meetings -- [open](https://calendar.google.com/calendar/embed?src=64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com&ctz=America%2FChicago)
 * Add Public calendar to your Calendar App -- [download](https://calendar.google.com/calendar/ical/64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com/public/basic.ics)

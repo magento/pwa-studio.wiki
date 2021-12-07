@@ -1,6 +1,6 @@
 * Weekly calls:
    * Wednesday, 15:00 UTC (Weekly Update)
-   * Bi-weekly office hours - https://bit.ly/3oCM4xc
+   * Bi-weekly office hours - Cancelled
    * Recordings - https://goo.gl/2uWUhX
 * Slack: [#pwa](https://www.adobe.io/open/magento/slack) Join #pwa
 * Contributing

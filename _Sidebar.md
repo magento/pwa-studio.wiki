@@ -1,6 +1,5 @@
-* Weekly calls:
-   * Wednesday, 15:00 UTC (Weekly Update)
-   * Bi-weekly office hours - Cancelled
+* Sync calls:
+   * Check the [calendar](https://calendar.google.com/calendar/embed?src=64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com&ctz=America%2FChicago)
    * Recordings - https://goo.gl/2uWUhX
 * Slack: [#pwa](https://www.adobe.io/open/magento/slack) Join #pwa
 * Contributing

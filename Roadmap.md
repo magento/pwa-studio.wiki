@@ -14,7 +14,7 @@ https://github.com/magento/pwa-studio/releases
    * Advanced Pricing 
    * Static Bundle Product
 3. Performance optimizations
-   * Integrated SSR🤞🏻
+   * Next.js and SSR
    * Integrated Performance Testing 
 4. Developer Experience
    * PWA on Adobe I/O

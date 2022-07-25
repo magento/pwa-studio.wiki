@@ -47,7 +47,7 @@ See our [Contribution guide][] for the full details on our contribution process.
 * Add Public calendar to your Calendar App -- [download](https://calendar.google.com/calendar/ical/64ooaerhsq8ajsdtpgepc1h33k%40group.calendar.google.com/public/basic.ics)
 
 ## Resources
-1. [devdocs site](https://pwastudio.io)
+1. [devdocs site](https://developer.adobe.com/commerce/pwa-studio/)
 2. [PWA Studio Venia Features](https://magento.github.io/pwa-studio/technologies/features)
 3. [contribution guide](https://github.com/magento/pwa-studio/blob/master/.github/CONTRIBUTING.md)
 4. [help wanted](https://github.com/magento/pwa-studio/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)

@@ -4,18 +4,15 @@ https://github.com/magento/pwa-studio/releases
 
 
 
-# Planning (2H 2022)
-1. Theming
-   * Base theme as a OOB PWA Studio theme 
-2. Storefront features
-   * B2B - Shared Catalog
-   * Staging preview for Venia
-   * Swatches on PLP and Layered Nav 
-   * Advanced Pricing 
-   * Static Bundle Product
-3. Performance optimizations
-   * Next.js and SSR
-   * Integrated Performance Testing 
-4. Developer Experience
-   * PWA on Adobe I/O
+# Coming next (2H 2022)
+
+Accessibility Improvements 
+
+# Planning (1H 2023)
+1. Performance optimizations
+   * Green Core Web Vitals  PLP, PDP and SRP 
+   * Integrated performance report
+2. Infrastructure and Hosting
+3. Theming
+
 
